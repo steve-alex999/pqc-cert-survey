@@ -1,0 +1,45 @@
+{
+  "site_list": {
+    "list_id": "382KL",
+    "created_on": "2026-12-09T22:00:02.357680",
+    "permalink": "https://tranco-list.eu/list/382KL/1000000",
+    "download": "https://tranco-list.eu/download/382KL/10000",
+    "top": 10000,
+    "rows": 10000,
+    "sha256": "e8903ee79889145db7aa12cd992beb3f8a076bf58423cf5c5e8b0d6b9fdf6a20",
+    "fetched_at": "2026-12-10T17:20:14+00:00",
+    "configuration": {
+      "filterPLD": "on",
+      "endDate": "2026-12-09",
+      "startDate": "2026-11-10",
+      "listPrefix": "1000000",
+      "providers": [
+        "crux",
+        "farsight",
+        "majestic",
+        "radar",
+        "umbrella"
+      ],
+      "isDailyList": true,
+      "filterTLD": "false",
+      "combinationMethod": "dowdall"
+    },
+    "file": "data/tranco-382KL-top10000.csv"
+  },
+  "excluded_by_request": 0,
+  "started_at": "2026-12-10T17:22:26+00:00",
+  "tool_version": "0.1.0",
+  "python": "3.15.2",
+  "openssl": "OpenSSL 4.1.0 23 Oct 2026",
+  "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+  "groups_offered": "*X25519MLKEM768:*X25519:secp256r1:secp384r1",
+  "alpn_offered": [
+    "h2",
+    "http/1.1"
+  ],
+  "concurrency": 8,
+  "timeout_seconds": 10.0,
+  "sites_scheduled": 10000,
+  "finished_at": "2026-12-10T17:38:59+00:00",
+  "records": 10000
+}

@@ -1,0 +1,174 @@
+{
+  "run": {
+    "site_list": {
+      "list_id": "382KL",
+      "created_on": "2026-12-09T22:00:02.357680",
+      "permalink": "https://tranco-list.eu/list/382KL/1000000",
+      "download": "https://tranco-list.eu/download/382KL/10000",
+      "top": 10000,
+      "rows": 10000,
+      "sha256": "e8903ee79889145db7aa12cd992beb3f8a076bf58423cf5c5e8b0d6b9fdf6a20",
+      "fetched_at": "2026-12-10T17:20:14+00:00",
+      "configuration": {
+        "filterPLD": "on",
+        "endDate": "2026-12-09",
+        "startDate": "2026-11-10",
+        "listPrefix": "1000000",
+        "providers": [
+          "crux",
+          "farsight",
+          "majestic",
+          "radar",
+          "umbrella"
+        ],
+        "isDailyList": true,
+        "filterTLD": "false",
+        "combinationMethod": "dowdall"
+      },
+      "file": "data/tranco-382KL-top10000.csv"
+    },
+    "excluded_by_request": 0,
+    "started_at": "2026-12-10T17:22:26+00:00",
+    "tool_version": "0.1.0",
+    "python": "3.15.2",
+    "openssl": "OpenSSL 4.1.0 23 Oct 2026",
+    "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+    "groups_offered": "*X25519MLKEM768:*X25519:secp256r1:secp384r1",
+    "alpn_offered": [
+      "h2",
+      "http/1.1"
+    ],
+    "concurrency": 8,
+    "timeout_seconds": 10.0,
+    "sites_scheduled": 10000,
+    "finished_at": "2026-12-10T17:38:59+00:00",
+    "records": 10000
+  },
+  "site_list": {
+    "list_id": "382KL",
+    "created_on": "2026-12-09T22:00:02.357680",
+    "permalink": "https://tranco-list.eu/list/382KL/1000000",
+    "download": "https://tranco-list.eu/download/382KL/10000",
+    "top": 10000,
+    "rows": 10000,
+    "sha256": "e8903ee79889145db7aa12cd992beb3f8a076bf58423cf5c5e8b0d6b9fdf6a20",
+    "fetched_at": "2026-12-10T17:20:14+00:00",
+    "configuration": {
+      "filterPLD": "on",
+      "endDate": "2026-12-09",
+      "startDate": "2026-11-10",
+      "listPrefix": "1000000",
+      "providers": [
+        "crux",
+        "farsight",
+        "majestic",
+        "radar",
+        "umbrella"
+      ],
+      "isDailyList": true,
+      "filterTLD": "false",
+      "combinationMethod": "dowdall"
+    },
+    "file": "data/tranco-382KL-top10000.csv"
+  },
+  "trust_store": {
+    "name": "Chrome Root Store",
+    "source": "https://chromium.googlesource.com/chromium/src/+/4501c50431c3ccf5ccf733c86661e5ceb30b121a/net/data/ssl/chrome_root_store",
+    "commit": "4501c50431c3ccf5ccf733c86661e5ceb30b121a",
+    "commit_time": "Thu Dec 10 16:53:07 2026",
+    "sha256": {
+      "root_store.certs": "88fdf305210c64f1946e650175017f6f6bfd2df94c275ecb4568dc37dca8dd81",
+      "root_store.textproto": "4a9d68df095a0a079bf9636fa9b1a3a736b74bd57f98139d2a56aa484e231934"
+    },
+    "trust_anchors": 95,
+    "fetched_at": "2026-12-10T17:20:28+00:00"
+  },
+  "sites_scanned": 10000,
+  "outcomes": {
+    "ok": 7442,
+    "no_trusted_path": 91,
+    "dns_error": 1357,
+    "connect_error": 730,
+    "timeout": 215,
+    "tls_error": 165,
+    "unparsable_cert": 0
+  },
+  "denominator_ok_sites": 7442,
+  "affected": 1621,
+  "affected_positions": {
+    "intermediate": 1605,
+    "intermediate+root": 16
+  },
+  "leaf_key_p256": 2693,
+  "hybrid_x25519mlkem768": 4717,
+  "hybrid_among_all_completed_handshakes": {
+    "completed": 7533,
+    "hybrid": 4732
+  },
+  "p256_on_alternative_path_only": 0,
+  "p256_sent_off_path": 3,
+  "hostname_mismatch": 159,
+  "leaf_expired_at_scan": 0,
+  "top_1000": {
+    "ok": 743,
+    "affected": 142,
+    "hybrid": 476
+  },
+  "leaf_keys": {
+    "RSA-2048": 4293,
+    "ECDSA P-256": 2693,
+    "RSA-4096": 293,
+    "ECDSA P-384": 115,
+    "RSA-3072": 48
+  },
+  "root_keys": {
+    "ECDSA P-384": 2659,
+    "RSA-2048": 2517,
+    "RSA-4096": 2250,
+    "ECDSA P-256": 16
+  },
+  "tls_versions": {
+    "TLSv1.3": 6394,
+    "TLSv1.2": 1139
+  },
+  "groups": {
+    "X25519MLKEM768": 4732,
+    "x25519": 2006,
+    "secp256r1": 697,
+    "secp384r1": 93,
+    "": 5
+  },
+  "p256_cas_behind_affected_sites": {
+    "WE1 (Google Trust Services)": 1384,
+    "WE2 (Google Trust Services)": 169,
+    "Amazon Root CA 3": 16,
+    "Sectigo Public Server Authentication CA OV E36 (Sectigo Limited)": 15,
+    "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)": 11,
+    "Cloudflare TLS Issuing ECC CA 3 (SSL Corporation)": 10,
+    "ZeroSSL ECC DV SSL CA 2 (ZeroSSL GmbH)": 7,
+    "Amazon ECDSA 256 M04": 7,
+    "Amazon ECDSA 256 M01": 7,
+    "Apple Public Server ECC CA 1 - G1 (Apple Inc.)": 3,
+    "Apple Public EV Server ECC CA 1 - G1 (Apple Inc.)": 2,
+    "InCommon ECC OV SSL CA 3 (InCommon, LLC)": 2,
+    "Sectigo Public Server Authentication CA EV E36 (Sectigo Limited)": 1,
+    "Amazon ECDSA 256 S18": 1,
+    "Sectigo Public Server Authentication CA OV E40 (Sectigo Limited)": 1,
+    "Amazon ECDSA 256 S17": 1
+  },
+  "distrust_date": "2027-03-15",
+  "affected_cert_expires_before_distrust": 1595,
+  "affected_cert_valid_past_distrust": 26,
+  "p256_cas_behind_certs_valid_past_distrust": {
+    "Sectigo Public Server Authentication CA OV E36 (Sectigo Limited)": 9,
+    "Amazon ECDSA 256 M04; Amazon Root CA 3": 6,
+    "Cloudflare TLS Issuing ECC CA 3 (SSL Corporation)": 3,
+    "Amazon ECDSA 256 M01; Amazon Root CA 3": 3,
+    "Sectigo Public Server Authentication CA DV E36 (Sectigo Limited)": 2,
+    "Amazon ECDSA 256 S18; Amazon Root CA 3": 1,
+    "Sectigo Public Server Authentication CA OV E40 (Sectigo Limited)": 1,
+    "Amazon ECDSA 256 S17; Amazon Root CA 3": 1
+  },
+  "store_roots_with_p256_keys": 3,
+  "store_roots": 95
+}

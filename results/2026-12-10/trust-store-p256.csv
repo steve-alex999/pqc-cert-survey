@@ -1,0 +1,4 @@
+subject,sha256,not_after
+"CN=Amazon Root CA 3,O=Amazon,C=US",18ce6cfe7bf14e60b2e347b8dfe868cb31d02ebb3ada271569f50343b46db3a4,2040-05-26
+"CN=GlobalSign,O=GlobalSign,OU=GlobalSign ECC Root CA - R4",b085d70b964f191a73e4af0d54ae7a0e07aafdaf9b71dd0862138ab7325a24a2,2038-01-19
+"CN=e-Szigno Root CA 2017,2.5.4.97=VATHU-23584497,O=Microsec Ltd.,L=Budapest,C=HU",beb00b30839b9bc32c32e4447905950641f26421b15ed089198b518ae2ea1b99,2042-08-22

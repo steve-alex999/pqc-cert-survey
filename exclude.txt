@@ -1,0 +1,1 @@
+# Domains removed from future runs at the operator's request, one per line.

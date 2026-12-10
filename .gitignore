@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+results/*/handshakes.jsonl.gz
+# per-site results stay local: totals only are published (Stephen, Dec 10, 2026)
+results/*/sites.csv
+results/smoke-*/

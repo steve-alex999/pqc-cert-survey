@@ -141,3 +141,7 @@ site certificate, and `unparsable_cert` when the certificate parser rejects a ce
 - **One date, one place.** Each run is a snapshot from one network location on one day.
 - **The browsers' wording:** Chrome says it "intends to" make the change and Edge says it "plans to".
   This survey therefore reports sites as at risk under the announced change, not as broken.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
